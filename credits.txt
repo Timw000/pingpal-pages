@@ -5,8 +5,8 @@ https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/
 MediaPipe Tasks Vision (Apache License 2.0)
 https://github.com/google-ai-edge/mediapipe
 
-Local Swedish fallback clips generated with meSpeak 2.0.2.
-https://github.com/mikolalysenko/mespeak
+Swedish audio generated locally with Piper, sv_SE-nst-medium (NST dataset, CC0).
+https://huggingface.co/rhasspy/piper-voices/blob/7a6c333ec560f0e688371adc2fbb7bbe105028c6/sv/sv_SE/nst/medium/MODEL_CARD
 
 ISC License
 
